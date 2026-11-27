@@ -1,6 +1,7 @@
 {
   config,
   pkgs,
+  lib,
   ...
 }:
 let
@@ -40,7 +41,6 @@ let
   );
 in
 {
-  nixpkgs.config.allowUnfree = true; # for discord and other sources
   # Home Manager needs a bit of information about you and the paths it should
   # manage.
   home.username = "thormas";
@@ -54,6 +54,20 @@ in
   # want to update the value, then make sure to first check the Home Manager
   # release notes.
   home.stateVersion = "25.11"; # Please read the comment before changing.
+
+  # Allowed unfree packages
+  nixpkgs.config.allowUnfreePredicate =
+    pkg:
+    builtins.elem (lib.getName pkg) [
+      # For zotero
+      "firefox-esr-140-bin-unwrapped"
+      # Other unfree packages
+      "discord"
+      "discord-unwrapped"
+    ];
+  nixpkgs.config.permittedInsecurePackages = [
+    "firefox-esr-140-bin-unwrapped-140.17.0esr"
+  ];
 
   # The home.packages option allows you to install Nix packages into your
   # environment.
@@ -86,7 +100,7 @@ in
 
     # Bibliography manager
     # TODO: enable it when an update will occur after the sensitive firefox fix
-    # pkgs.zotero
+    pkgs.zotero
 
     # Dev env management (system deps, language deps, processes, tasks, secrets)
     pkgs.mise
