@@ -80,37 +80,46 @@ in
     # # Adds the 'hello' command to your environment. It prints a friendly
     # # "Hello, world!" when run.
     # pkgs.hello
+
+    # Terminal
+    pkgs.wezterm
+
+    # Versioning
     pkgs.git
-    pkgs.stow
-    pkgs.tmux
-    pkgs.xclip
-    pkgs.keepassxc
     pkgs.gitg
+    # Clipboard
+    pkgs.xclip
+    # Terminal duplication
+    pkgs.tmux
+    # Dotfile symlinking
+    pkgs.stow
+    # Markdown previewer
+    pkgs.glow
+    # Password manager
+    pkgs.keepassxc
+
+    # Image editors
     pkgs.chafa
     pkgs.inkscape
     pkgs.gimp
     pkgs.imagemagick
 
-    # Just
-    pkgs.just
-
-    # Typst
+    # Document production
     pkgs.typst
-
-    # Latex
     tex
 
-    # Markdown previewer
-    pkgs.glow
-
-    # Bibliography manager
+    # Knowledge management
+    # Notes
+    pkgs.joplin-desktop
+    # Bibliography
     pkgs.jabref
 
     # Dev env management (system deps, language deps, processes, tasks, secrets)
     pkgs.mise
     pkgs.direnv
+    pkgs.just
 
-    pkgs.joplin-desktop
+    # Social networks
     pkgs.telegram-desktop
     pkgs.discord
     pkgs.signal-desktop
