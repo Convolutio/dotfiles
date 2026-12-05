@@ -111,6 +111,7 @@ in
     pkgs.direnv
 
     pkgs.joplin-desktop
+    pkgs.telegram-desktop
     pkgs.discord
     pkgs.signal-desktop
 
