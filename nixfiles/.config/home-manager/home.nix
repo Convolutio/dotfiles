@@ -104,6 +104,7 @@ in
 
     pkgs.joplin-desktop
     pkgs.discord
+    pkgs.signal-desktop
 
     # Lsp available at home scope
     pkgs.tinymist
