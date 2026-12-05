@@ -85,10 +85,7 @@ in
     pkgs.wezterm
 
     # Versioning
-    pkgs.git
     pkgs.gitg
-    # Mailing
-    pkgs.thunderbird
     # Clipboard
     pkgs.xclip
     # Terminal duplication
