@@ -55,6 +55,14 @@ in
   # release notes.
   home.stateVersion = "25.11"; # Please read the comment before changing.
 
+  # Generic linux targetted for gpu usage
+  targets.genericLinux = {
+    enable = true;
+    gpu = {
+      enable = true;
+    };
+  };
+
   # Allowed unfree packages
   nixpkgs.config.allowUnfreePredicate =
     pkg:
