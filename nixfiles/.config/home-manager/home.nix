@@ -235,6 +235,9 @@ in
       "en-GB"
       "fr"
     ];
+    policies = {
+      DisableTelemetry = true;
+    };
   };
 
   # ----------------- Helix -----------------
