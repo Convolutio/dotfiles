@@ -59,14 +59,11 @@ in
   nixpkgs.config.allowUnfreePredicate =
     pkg:
     builtins.elem (lib.getName pkg) [
-      # For zotero
-      "firefox-esr-140-bin-unwrapped"
       # Other unfree packages
       "discord"
       "discord-unwrapped"
     ];
   nixpkgs.config.permittedInsecurePackages = [
-    "firefox-esr-140-bin-unwrapped-140.17.0esr"
   ];
 
   # The home.packages option allows you to install Nix packages into your
@@ -99,8 +96,7 @@ in
     pkgs.glow
 
     # Bibliography manager
-    # TODO: enable it when an update will occur after the sensitive firefox fix
-    pkgs.zotero
+    pkgs.jabref
 
     # Dev env management (system deps, language deps, processes, tasks, secrets)
     pkgs.mise
