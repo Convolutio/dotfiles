@@ -220,7 +220,7 @@ in
   programs.home-manager.enable = true;
 
   # Imports
-  imports = [ ];
+  imports = [ ./accounts.nix ];
 
   # ----------------- Git -----------------
   programs.git = {
@@ -237,6 +237,9 @@ in
     ];
     policies = {
       DisableTelemetry = true;
+    };
+    profiles."Default" = {
+      isDefault = true;
     };
   };
 
