@@ -1,3 +1,6 @@
 [submodule "git/.config/git-main"]
 	path = git/.config/git-main
 	url = git@github.com:Convolutio/git-config.git
+[submodule "nixfiles/.config/home-manager/home-private"]
+	path = nixfiles/.config/home-manager/home-private
+	url = ssh://git@codeberg.org/Convolutio/home-private.git

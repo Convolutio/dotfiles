@@ -220,7 +220,7 @@ in
   programs.home-manager.enable = true;
 
   # Imports
-  imports = [ ./accounts.nix ];
+  imports = [ ./home-private/accounts.nix ];
 
   # ----------------- Git -----------------
   programs.git = {
