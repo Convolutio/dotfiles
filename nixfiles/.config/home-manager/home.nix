@@ -108,6 +108,8 @@ in
     tex
 
     # Knowledge management
+    # Paper PDF reader
+    pkgs.sioyek
     # Notes
     pkgs.joplin-desktop
     # Bibliography
